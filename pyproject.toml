@@ -1,0 +1,20 @@
+[build-system]
+requires=["setuptools>=68","wheel"]
+build-backend="setuptools.build_meta"
+[project]
+name="meta-analysis-audit-toolkit"
+version="0.1.0"
+description="Audit PRISMA counts, effect sizes, heterogeneity, RoB and GRADE tables for systematic reviews"
+readme="README.md"
+requires-python=">=3.10"
+license={text="MIT"}
+authors=[{name="Ikken Aisin"}]
+dependencies=[]
+[project.optional-dependencies]
+dev=["pytest>=8","build>=1"]
+[project.scripts]
+meta-audit="meta_audit.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]
+[tool.pytest.ini_options]
+testpaths=["tests"]

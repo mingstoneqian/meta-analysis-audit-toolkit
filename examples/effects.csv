@@ -1,0 +1,4 @@
+study,estimate,ci_low,ci_high,se,rob,grade,n_intervention,n_control
+Synthetic A,-0.40,-0.70,-0.10,0.153,some concerns,low,120,118
+Synthetic B,-0.20,-0.55,0.15,0.179,low,moderate,95,97
+Synthetic C,-0.80,-1.20,-0.40,0.204,high,very low,80,82
