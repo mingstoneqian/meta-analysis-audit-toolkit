@@ -1,0 +1,8 @@
+site_name: Meta-analysis Audit Toolkit
+repo_url: https://github.com/mingstoneqian/meta-analysis-audit-toolkit
+theme:
+  name: material
+nav:
+  - Home: index.md
+  - Usage: usage.md
+  - Methods: methods.md

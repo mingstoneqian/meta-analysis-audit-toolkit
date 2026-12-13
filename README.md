@@ -7,7 +7,11 @@
 Small, dependency-free Python CLI for checking numbers that commonly drift between a systematic-review manuscript, supplement, figures, and tables.
 
 ## Features
-- PRISMA count reconciliation
+- PRISMA count reconciliation and PRISMA 2020 flow-box mapping
+- Ratio measures (OR/RR/HR) checked on log scale
+- Forest-plot data and weight checks
+- Covidence/RevMan CSV templates and import checks
+- Exit code 1 on failed checks for CI
 - Effect-size confidence interval, midpoint, SE-from-CI, and approximate p-value checks
 - Heterogeneity audit: Q, I², DerSimonian-Laird tau², fixed/random pooled checks
 - RoB/GRADE controlled-vocabulary and sample-size validation
@@ -16,14 +20,15 @@ Small, dependency-free Python CLI for checking numbers that commonly drift betwe
 
 ## Install
 ```bash
-git clone https://github.com/mingstoneqian/meta-analysis-audit-toolkit.git
-cd meta-analysis-audit-toolkit
-python -m pip install -e .
+python -m pip install meta-analysis-audit-toolkit
 ```
 
 ## Quick start
 ```bash
-meta-audit prisma examples/prisma.json
+meta-audit prisma2020 examples/prisma.json
+meta-audit effects examples/ratio_effects.csv
+meta-audit forest examples/forest.csv
+meta-audit template covidence --out covidence.csv
 meta-audit effects examples/effects.csv
 meta-audit heterogeneity examples/effects.csv
 meta-audit tables examples/effects.csv
