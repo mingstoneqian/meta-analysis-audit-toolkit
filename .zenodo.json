@@ -1,0 +1,33 @@
+{
+  "title": "Meta-analysis Audit Toolkit",
+  "description": "A Python command-line toolkit that audits systematic-review and meta-analysis numbers before submission: PRISMA count reconciliation, effect-size confidence interval and standard error checks, heterogeneity statistics, and risk-of-bias and GRADE table validation, with Markdown and JSON audit reports.",
+  "creators": [
+    {
+      "name": "Aisin, Ikken",
+      "orcid": "0000-0002-7446-265X"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": [
+    "meta-analysis",
+    "systematic review",
+    "PRISMA",
+    "evidence synthesis",
+    "risk of bias",
+    "GRADE",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mingstoneqian/meta-analysis-audit-toolkit",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://pypi.org/project/meta-analysis-audit-toolkit/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
