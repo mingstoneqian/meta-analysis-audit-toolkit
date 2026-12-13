@@ -4,3 +4,9 @@ dist/
 build/
 .pytest_cache/
 audit-report.md
+
+# Local launch planning; not part of the public repository
+docs/launch/outreach.md
+docs/launch/codex-evidence-checklist.md
+docs/launch/maintenance-calendar.md
+docs/launch/metrics-tracker.csv

@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and discussion
+    url: https://github.com/mingstoneqian/meta-analysis-audit-toolkit/discussions
+    about: Ask usage or methods questions in GitHub Discussions.

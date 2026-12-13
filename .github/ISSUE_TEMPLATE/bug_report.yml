@@ -1,0 +1,43 @@
+name: Bug report
+description: Report a reproducible problem using synthetic or public data only
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do not include patient-level, unpublished, or confidential data.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Command and synthetic/public input needed to reproduce it.
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Toolkit and Python versions
+      placeholder: "meta-analysis-audit-toolkit 0.1.1; Python 3.12"
+    validations:
+      required: true
