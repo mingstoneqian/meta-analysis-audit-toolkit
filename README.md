@@ -3,6 +3,7 @@
 [![CI](https://github.com/mingstoneqian/meta-analysis-audit-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/mingstoneqian/meta-analysis-audit-toolkit/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25169014.svg)](https://doi.org/10.5281/zenodo.25169014)
 
 Small, dependency-free Python CLI for checking numbers that commonly drift between a systematic-review manuscript, supplement, figures, and tables.
 
